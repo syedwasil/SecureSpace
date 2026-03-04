@@ -1,0 +1,61 @@
+name: flutter_secure_space
+description: "SecureSpace - Your private vault for photos, videos & files"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.1.0
+
+  # Auth & Secure Storage
+  local_auth: ^2.2.0
+  flutter_secure_storage: ^9.0.0
+
+  # Database
+  sqflite: ^2.3.0
+  path: ^1.9.0
+
+  # Crypto (built-in dart:convert covers AES XOR, use crypto for hashing)
+  crypto: ^3.0.3
+
+  # File picking & media
+  image_picker: ^1.0.7
+  file_picker: ^8.0.0
+
+  # Media viewing
+  video_player: ^2.8.0
+  photo_view: ^0.15.0
+
+  # Utilities
+  share_plus: ^9.0.0
+  path_provider: ^2.1.2
+  intl: ^0.19.0
+  shared_preferences: ^2.2.3
+  uuid: ^4.3.3
+  mime: ^1.0.5
+  permission_handler: ^11.3.1
+
+  # V2Expansion Dependencies
+  camera: ^0.10.5+9
+  usage_stats: ^1.1.0
+  device_apps: ^2.2.0
+  image_gallery_saver: ^2.0.3
+  flutter_launcher_icons: ^0.13.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/animations/
